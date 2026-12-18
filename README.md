@@ -17,6 +17,7 @@ I'm interested in penetration testing and software development. I enjoy learning
 ### A Bit About Me
 
 - 🎮 I enjoy playing video games.
+- 🎶 I enjoy making music with FL STUDIO.
 - 📺 I like watching anime.
 - 📚 I enjoy reading books.
 - 🎨 I like drawing.
