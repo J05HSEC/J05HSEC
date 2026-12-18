@@ -12,7 +12,7 @@ I'm interested in penetration testing and software development. I enjoy learning
 
 - **Languages:** Python, Java, HTML, CSS
 - **Operating Systems:** Kali Linux, Windows, Ubuntu
-- **Tools:** Git, GitHub, PowerShell
+- **Tools:** Git, GitHub, PowerShell, Figma
 
 ### A Bit About Me
 
